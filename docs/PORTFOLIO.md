@@ -1,0 +1,2 @@
+# Portfolio draft — not a completed study
+AgentEval Nexus investigates when tool use, planning, verification and collaboration justify additional computational resources. The prototype implements 120 synthetic tasks, seven architecture options, deterministic scoring and preliminary routing. Real inference experiments, learned-router validation and cloud deployment are pending. No empirical performance claim is made.

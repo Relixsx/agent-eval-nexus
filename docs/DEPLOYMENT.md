@@ -1,0 +1,2 @@
+# Deployment
+Use the Render Docker blueprint with live mode disabled initially. Verify health, frontend and mobile navigation. Free hosting may sleep. Set model endpoint, identifier and key as server-side secrets only. Before public live mode, verify provider terms, spending caps, durable quotas, security and real pilot results. Do not purchase services without authorization. No cloud account or inference credential has been verified. See https://render.com/docs/free and https://render.com/docs/blueprint-spec for current requirements.

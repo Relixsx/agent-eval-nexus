@@ -1,0 +1,1 @@
+No real model runs are present. test-report.txt is engineering verification, not a benchmark result. published.jsonl is intentionally absent. Do not substitute test-double outputs for genuine research observations.

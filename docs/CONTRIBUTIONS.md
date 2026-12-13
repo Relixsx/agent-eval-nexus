@@ -1,0 +1,2 @@
+# Contribution record
+Initial source, tests and draft documentation were produced with AI assistance. The project owner supplied the research brief. No independent personal coding, experiments or authorship is asserted. Suggested personal tasks: independently audit answers, implement an evaluator, reproduce a real pilot, implement grouped bootstrap and calibration, and inspect false verification outcomes.

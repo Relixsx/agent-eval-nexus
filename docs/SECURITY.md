@@ -1,0 +1,2 @@
+# Security
+Development prototype only. Public demo uses curated task IDs, bounded model calls, restricted arithmetic and task-specific tools, no arbitrary network or shell tool, CSP and single-process quotas. Provider credentials come from environment only. Do not enable public live mode until durable rate/spend limits, provider terms, logging policy, dependency scanning and external security checks are in place.

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: agent-eval-nexus
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NEXUS_ENABLE_LIVE
+        value: '0'
+      - key: NEXUS_BASE_URL
+        sync: false
+      - key: NEXUS_MODEL
+        sync: false
+      - key: NEXUS_API_KEY
+        sync: false
